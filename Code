@@ -1,0 +1,33 @@
+import sys
+import time
+
+def jalanin_lirik():
+    lirik = [
+        ("\nOne big nation ", 0.08, 0.6),
+        ("With no patience ", 0.09, 0.4),
+        ("Time for raging ", 0.09, 0.4),
+        ("Time to burn this shit down ", 0.08, 0.1),
+        ("Burn this shit down ", 0.08, 0.4),
+        ("Burn this shit down... ", 0.12, 0.4),
+        ("We about to burn this shit out ", 0.08, 0.4), 
+           
+    ]
+
+    print("\n== Burn This Shit Down - Travis Scott ==")
+    time.sleep(0.1)
+
+    for baris_lagu, delay_karakter, delay_setelah in lirik:
+
+        # Efek mengetik per karakter
+        for karakter in baris_lagu:
+            print(karakter, end="")
+            sys.stdout.flush()
+            time.sleep(delay_karakter)
+
+        # Jeda mengikuti perpindahan nada/lirik
+        time.sleep(delay_setelah)
+        print("")
+
+    print("// Code by Fanncode ")
+
+jalanin_lirik()
